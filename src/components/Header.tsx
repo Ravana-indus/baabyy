@@ -31,7 +31,7 @@ export default function Header() {
         fontSize: 12, fontWeight: 600, letterSpacing: '0.04em',
         padding: '8px 24px', textAlign: 'center',
       }}>
-        free island-wide shipping over Rs. 8,000 · same-day Colombo before 12pm
+        free island-wide shipping over Rs. 8,000 · same-day Colombo before 12pm 🌥
       </div>
 
       <div style={{
@@ -51,16 +51,17 @@ export default function Header() {
             {path: '/shop/feeding', label: 'Feeding'},
             {path: '/shop/play', label: 'Play'},
             {path: '/shop/mama', label: 'Mama'},
-            {path: '/shop/travel', label: 'Gifts'},
-          ].map(({path, label}) => (
+            {path: '/shop/travel', label: 'Gifts', special: true},
+          ].map(({path, label, special}) => (
             <Link
               key={path}
               to={path}
-              className="px-1 py-2 text-sm font-semibold transition-colors"
               style={{
-                color: isActive(path) ? 'var(--color-ink-900)' : 'var(--color-ink-700)',
-                fontWeight: isActive(path) ? 700 : 600,
-                borderBottom: isActive(path) ? '2px solid var(--color-cloud-400)' : '2px solid transparent',
+                color: special && !isActive(path) ? 'var(--color-blush-500)' : isActive(path) ? 'var(--color-ink-900)' : 'var(--color-ink-700)',
+                fontSize: 14, fontWeight: isActive(path) ? 700 : 600,
+                padding: '8px 4px', cursor: 'pointer', position: 'relative',
+                background: 'none', border: 'none', fontFamily: 'var(--font-sans)',
+                textDecoration: 'none', borderBottom: 'none',
               }}
             >
               {label}
@@ -90,11 +91,21 @@ export default function Header() {
         <Link to={user ? '/account' : '/login'} className="icon-btn" title="Account">
           <i className="ph ph-user" style={{fontSize: 20}} />
         </Link>
-        <Link to="/cart" className="icon-btn relative" title="Cart">
+        <button className="icon-btn" title="Wishlist" style={{position: 'relative'}}>
+          <i className="ph ph-heart" style={{fontSize: 20}} />
+        </button>
+        <Link to="/cart" className="icon-btn" style={{position: 'relative'}} title="Cart">
           <i className="ph ph-shopping-bag-open" style={{fontSize: 20}} />
           {itemCount > 0 && (
-            <span className="absolute -top-0.5 -right-0.5 flex items-center justify-center text-white text-[10px] font-bold rounded-full"
-              style={{background: 'var(--color-blush-400)', minWidth: 18, height: 18, padding: '0 5px', boxShadow: '0 2px 6px rgba(210,114,134,0.4)'}}>
+            <span style={{
+              position: 'absolute', top: -2, right: -2,
+              background: 'var(--color-blush-400)', color: '#fff',
+              fontSize: 10, fontWeight: 700,
+              minWidth: 18, height: 18, padding: '0 5px',
+              borderRadius: 999,
+              display: 'flex', alignItems: 'center', justifyContent: 'center',
+              boxShadow: '0 2px 6px rgba(210,114,134,0.4)',
+            }}>
               {itemCount}
             </span>
           )}

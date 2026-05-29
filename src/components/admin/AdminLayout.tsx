@@ -1,5 +1,5 @@
 import {useState} from 'react';
-import {Link, useLocation, useNavigate, Outlet} from 'react-router-dom';
+import {Link, useLocation, Outlet} from 'react-router-dom';
 import {useAuth} from '../../context/AuthContext';
 
 const NAV_ITEMS = [
@@ -19,25 +19,8 @@ const NAV_ITEMS = [
 
 export default function AdminLayout() {
   const location = useLocation();
-  const navigate = useNavigate();
-  const {isAdmin, loading, signOut} = useAuth();
+  const {signOut} = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
-
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center" style={{background: 'var(--color-cream-50)'}}>
-        <div className="text-center">
-          <div className="w-8 h-8 rounded-full animate-spin mx-auto mb-3" style={{border: '2px solid var(--color-cloud-400)', borderTopColor: 'transparent'}} />
-          <p className="text-sm" style={{color: 'var(--color-ink-500)'}}>Loading admin...</p>
-        </div>
-      </div>
-    );
-  }
-
-  if (!isAdmin) {
-    navigate('/');
-    return null;
-  }
 
   return (
     <div className="min-h-screen flex" style={{background: 'var(--color-cream-50)'}}>
