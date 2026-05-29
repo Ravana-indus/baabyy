@@ -1,0 +1,132 @@
+@import url("./tokens.css");
+@import url('https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css');
+@import url('https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css');
+
+html, body { margin: 0; background: var(--bg); }
+body { min-height: 100vh; }
+
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+
+a { border: none; cursor: pointer; }
+
+button { font-family: var(--font-sans); }
+
+/* shared utility */
+.kit-main { flex: 1; }
+.eyebrow { display: inline-block; }
+
+/* primary + outline button shared shapes */
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 16px 26px;
+  font-weight: 700;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 10px 24px rgba(62,122,158,0.30), inset 0 1px 0 rgba(255,255,255,0.25);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-soft), background var(--dur-fast) var(--ease-soft), box-shadow var(--dur-base) var(--ease-soft);
+}
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-primary:active { transform: scale(0.97); }
+
+.btn-outline {
+  background: #fff;
+  color: var(--ink-900);
+  border: 1.5px solid var(--ink-200);
+  border-radius: 999px;
+  padding: 15px 24px;
+  font-weight: 600;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color var(--dur-fast) var(--ease-soft), transform var(--dur-fast) var(--ease-soft);
+}
+.btn-outline:hover { border-color: var(--ink-400); }
+.btn-outline:active { transform: scale(0.97); }
+
+.btn-dark {
+  background: var(--ink-900);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(31,34,54,0.30);
+  transition: transform var(--dur-fast) var(--ease-soft);
+}
+.btn-dark:active { transform: scale(0.97); }
+
+/* float anim */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%     { transform: translateY(-12px); }
+}
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%     { transform: translateY(-8px) rotate(2deg); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spinIn {
+  from { opacity: 0; transform: scale(0.7) rotate(-20deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0); }
+}
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.fadeup { animation: fadeUp .42s var(--ease-soft) both; }
+
+/* density */
+body[data-density="cozy"]      { --pad-section: 48px; --grid-gap: 14px; }
+body[data-density="comfy"]     { --pad-section: 64px; --grid-gap: 20px; }
+body[data-density="spacious"]  { --pad-section: 96px; --grid-gap: 28px; }
+body { --pad-section: 64px; --grid-gap: 20px; }
+
+/* scrollbar polish */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--ink-200); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-300); }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* inputs */
+.field {
+  width: 100%;
+  background: #fff;
+  border: 1.5px solid var(--ink-200);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: var(--ink-900);
+  outline: none;
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+}
+.field:focus { border-color: var(--cloud-400); box-shadow: 0 0 0 4px rgba(96,152,188,0.14); }
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-700);
+  margin-bottom: 6px;
+}
+
+/* link reset for in-app links */
+.lnk { color: var(--cloud-500); cursor: pointer; border-bottom: 1px solid var(--cloud-200); }
+.lnk:hover { color: var(--cloud-600); border-color: var(--cloud-400); }

@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Baabyy.com — Design Token System
+   Theme: "Cloud" — soft blue x blush pink with lavender bridge.
+   Premium-for-the-tiniest-VIPs: cream backgrounds, deep ink,
+   joyful handwritten accents.
+============================================================ */
+
+@theme {
+  /* Cloud Blue (primary) */
+  --color-cloud-50: #F1F7FB;
+  --color-cloud-100: #DEECF5;
+  --color-cloud-200: #BBD7E8;
+  --color-cloud-300: #8FBBD5;
+  --color-cloud-400: #6098BC;
+  --color-cloud-500: #3E7A9E;
+  --color-cloud-600: #2E6082;
+  --color-cloud-700: #234862;
+
+  /* Blush (secondary) */
+  --color-blush-50: #FDF4F6;
+  --color-blush-100: #F8E1E8;
+  --color-blush-200: #F1C1CD;
+  --color-blush-300: #E59CAE;
+  --color-blush-400: #D27286;
+  --color-blush-500: #B85068;
+  --color-blush-600: #963F54;
+  --color-blush-700: #6F2E3F;
+
+  /* Lavender (bridge) */
+  --color-lavender-50: #F6F2FB;
+  --color-lavender-100: #E8DEF5;
+  --color-lavender-200: #D2BFEA;
+  --color-lavender-300: #B49CDA;
+  --color-lavender-400: #9778C5;
+  --color-lavender-500: #7A57AB;
+
+  /* Cream Neutrals */
+  --color-cream-50: #FFFBF5;
+  --color-cream-100: #FBF4E9;
+  --color-cream-200: #F4E8D5;
+  --color-cream-300: #E8D7BC;
+
+  /* Ink (text + structure) */
+  --color-ink-900: #1F2236;
+  --color-ink-800: #2E314B;
+  --color-ink-700: #444868;
+  --color-ink-600: #5A5E7F;
+  --color-ink-500: #7A7F9C;
+  --color-ink-400: #9DA2BC;
+  --color-ink-300: #BFC2D6;
+  --color-ink-200: #DEE0EC;
+  --color-ink-100: #ECEEF5;
+  --color-ink-50: #F6F7FB;
+
+  /* Joyful accents */
+  --color-sunshine: #FFD17A;
+  --color-mint: #A8DDC1;
+  --color-coral: #FFAA8E;
+
+  /* Typography */
+  --font-display: "DM Serif Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script: "Caveat", "Brush Script MT", cursive;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+/* ============================================================
+   Base styles
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--color-cream-50);
+  color: var(--color-ink-900);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--color-ink-900);
+  margin: 0 0 16px 0;
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 60px; letter-spacing: -0.02em; }
+h2 { font-size: 44px; }
+h3 { font-size: 32px; }
+h4 { font-size: 24px; font-family: var(--font-sans); font-weight: 700; letter-spacing: -0.005em; }
+h5 { font-size: 18px; font-family: var(--font-sans); font-weight: 700; margin: 0 0 12px; }
+
+p {
+  margin: 0 0 16px;
+  color: var(--color-ink-600);
+  text-wrap: pretty;
+  max-width: 64ch;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-blush-400);
+}
+
+.script {
+  font-family: var(--font-script);
+  font-weight: 500;
+  color: var(--color-lavender-400);
+  font-size: 1.4em;
+  line-height: 1;
+}
+
+small { font-size: 14px; color: var(--color-ink-400); }
+
+a {
+  color: var(--color-cloud-500);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-cloud-200);
+  transition: color 120ms cubic-bezier(0.22, 0.61, 0.36, 1), border-color 120ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+a:hover { color: var(--color-cloud-600); border-color: var(--color-cloud-400); }
+
+button {
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+/* ============================================================
+   Button styles
+============================================================ */
+.btn-primary {
+  background: var(--color-cloud-400);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 16px 26px;
+  font-weight: 700;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 10px 24px rgba(62,122,158,0.30), inset 0 1px 0 rgba(255,255,255,0.25);
+  cursor: pointer;
+  transition: transform 120ms cubic-bezier(0.22, 0.61, 0.36, 1), background 120ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.btn-primary:hover { background: var(--color-cloud-500); }
+.btn-primary:active { transform: scale(0.97); }
+
+.btn-outline {
+  background: #fff;
+  color: var(--color-ink-900);
+  border: 1.5px solid var(--color-ink-200);
+  border-radius: 999px;
+  padding: 15px 24px;
+  font-weight: 600;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 120ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.btn-outline:hover { border-color: var(--color-ink-400); }
+.btn-outline:active { transform: scale(0.97); }
+
+.btn-dark {
+  background: var(--color-ink-900);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(31,34,54,0.30);
+  transition: transform 120ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.btn-dark:active { transform: scale(0.97); }
+
+/* ============================================================
+   Animations
+============================================================ */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%     { transform: translateY(-12px); }
+}
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%     { transform: translateY(-8px) rotate(2deg); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spinIn {
+  from { opacity: 0; transform: scale(0.7) rotate(-20deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0); }
+}
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.fadeup { animation: fadeUp .42s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
+
+/* ============================================================
+   Density
+============================================================ */
+body[data-density="cozy"]      { --pad-section: 48px; --grid-gap: 14px; }
+body[data-density="comfy"]     { --pad-section: 64px; --grid-gap: 20px; }
+body[data-density="spacious"]  { --pad-section: 96px; --grid-gap: 28px; }
+body { --pad-section: 64px; --grid-gap: 20px; }
+
+/* ============================================================
+   Scrollbar
+============================================================ */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--color-ink-200); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-ink-300); }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ============================================================
+   Form fields
+============================================================ */
+.field {
+  width: 100%;
+  background: #fff;
+  border: 1.5px solid var(--color-ink-200);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: var(--color-ink-900);
+  outline: none;
+  transition: border-color 120ms, box-shadow 120ms;
+}
+.field:focus { border-color: var(--color-cloud-400); box-shadow: 0 0 0 4px rgba(96,152,188,0.14); }
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-ink-700);
+  margin-bottom: 6px;
+}
+
+/* ============================================================
+   Utility
+============================================================ */
+.lnk { color: var(--color-cloud-500); cursor: pointer; border-bottom: 1px solid var(--color-cloud-200); }
+.lnk:hover { color: var(--color-cloud-600); border-color: var(--color-cloud-400); }

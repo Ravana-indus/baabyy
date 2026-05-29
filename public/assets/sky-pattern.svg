@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DEECF5"></stop>
+      <stop offset="0.5" stop-color="#F6F2FB"></stop>
+      <stop offset="1" stop-color="#F8E1E8"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#skyg)"></rect>
+  
+  <g fill="#FFFFFF" opacity="0.7">
+    <ellipse cx="120" cy="120" rx="58" ry="22"></ellipse>
+    <ellipse cx="160" cy="110" rx="40" ry="20"></ellipse>
+    <ellipse cx="900" cy="80" rx="70" ry="26"></ellipse>
+    <ellipse cx="950" cy="72" rx="48" ry="20"></ellipse>
+    <ellipse cx="700" cy="200" rx="50" ry="20"></ellipse>
+    <ellipse cx="320" cy="280" rx="80" ry="28"></ellipse>
+    <ellipse cx="380" cy="270" rx="50" ry="22"></ellipse>
+    <ellipse cx="1080" cy="240" rx="62" ry="22"></ellipse>
+  </g>
+  <g fill="#FFD17A" opacity="0.6">
+    <circle cx="60" cy="60" r="3"></circle><circle cx="500" cy="40" r="3"></circle><circle cx="820" cy="320" r="3"></circle>
+    <circle cx="200" cy="220" r="2.5"></circle><circle cx="1050" cy="120" r="3"></circle>
+  </g>
+</svg>

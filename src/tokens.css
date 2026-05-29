@@ -1,0 +1,222 @@
+/* ============================================================
+   Baaby.lk — Colors & Type tokens
+   Theme: "Cloud" — soft blue × blush pink with lavender bridge.
+   Premium-for-the-tiniest-VIPs feel: cream backgrounds, deep ink,
+   joyful handwritten accents.
+============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Caveat:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ---------- Cloud Blue (primary) ---------- */
+  --cloud-50:  #F1F7FB;
+  --cloud-100: #DEECF5;
+  --cloud-200: #BBD7E8;
+  --cloud-300: #8FBBD5;
+  --cloud-400: #6098BC;
+  --cloud-500: #3E7A9E;
+  --cloud-600: #2E6082;
+  --cloud-700: #234862;
+
+  /* ---------- Blush (secondary) ---------- */
+  --blush-50:  #FDF4F6;
+  --blush-100: #F8E1E8;
+  --blush-200: #F1C1CD;
+  --blush-300: #E59CAE;
+  --blush-400: #D27286;
+  --blush-500: #B85068;
+  --blush-600: #963F54;
+  --blush-700: #6F2E3F;
+
+  /* ---------- Lavender (the blue × pink bridge) ---------- */
+  --lavender-50:  #F6F2FB;
+  --lavender-100: #E8DEF5;
+  --lavender-200: #D2BFEA;
+  --lavender-300: #B49CDA;
+  --lavender-400: #9778C5;
+  --lavender-500: #7A57AB;
+
+  /* ---------- Cream Neutrals ---------- */
+  --cream-50:  #FFFBF5;   /* canvas */
+  --cream-100: #FBF4E9;
+  --cream-200: #F4E8D5;
+  --cream-300: #E8D7BC;
+
+  /* ---------- Ink (text + structure) ---------- */
+  --ink-900: #1F2236;
+  --ink-800: #2E314B;
+  --ink-700: #444868;
+  --ink-600: #5A5E7F;
+  --ink-500: #7A7F9C;
+  --ink-400: #9DA2BC;
+  --ink-300: #BFC2D6;
+  --ink-200: #DEE0EC;
+  --ink-100: #ECEEF5;
+  --ink-50:  #F6F7FB;
+
+  /* ---------- Joyful accents ---------- */
+  --sunshine: #FFD17A;     /* duckling yellow */
+  --mint:     #A8DDC1;     /* nursery green */
+  --coral:    #FFAA8E;     /* warm cheek */
+
+  /* ---------- Semantic ---------- */
+  --bg:            var(--cream-50);
+  --bg-elevated:   #FFFFFF;
+  --bg-sunken:     var(--cream-100);
+  --surface:       #FFFFFF;
+  --surface-soft:  var(--cloud-50);
+
+  --fg:            var(--ink-900);
+  --fg-muted:      var(--ink-600);
+  --fg-subtle:     var(--ink-400);
+  --fg-on-primary: #FFFFFF;
+
+  --primary:       var(--cloud-400);
+  --primary-hover: var(--cloud-500);
+  --primary-press: var(--cloud-600);
+  --primary-soft:  var(--cloud-100);
+
+  --secondary:       var(--blush-400);
+  --secondary-hover: var(--blush-500);
+  --secondary-soft:  var(--blush-100);
+
+  --accent:        var(--lavender-400);
+  --accent-soft:   var(--lavender-100);
+
+  --border:        rgba(31, 34, 54, 0.08);
+  --border-strong: rgba(31, 34, 54, 0.16);
+  --divider:       var(--ink-100);
+
+  --success: #4CAF7E;
+  --warning: #E9A23B;
+  --danger:  #D9485F;
+  --info:    var(--cloud-500);
+
+  /* ---------- Radii — generously rounded, baby-soft ---------- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 36px;
+  --radius-pill: 999px;
+
+  /* ---------- Spacing scale (4pt) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ---------- Shadows — feathery, never harsh ---------- */
+  --shadow-xs:  0 1px 2px rgba(31, 34, 54, 0.04);
+  --shadow-sm:  0 2px 6px rgba(31, 34, 54, 0.05), 0 1px 2px rgba(31, 34, 54, 0.04);
+  --shadow-md:  0 8px 20px rgba(62, 122, 158, 0.10), 0 2px 6px rgba(31, 34, 54, 0.04);
+  --shadow-lg:  0 20px 40px rgba(62, 122, 158, 0.14), 0 4px 10px rgba(31, 34, 54, 0.05);
+  --shadow-xl:  0 30px 60px rgba(122, 87, 171, 0.18);
+  --shadow-blush: 0 12px 28px rgba(210, 114, 134, 0.22);
+  --shadow-inset: inset 0 1px 0 rgba(255,255,255,0.6);
+
+  /* ---------- Typography ---------- */
+  --font-display: "DM Serif Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans:    "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script:  "Caveat", "Brush Script MT", cursive;
+  --font-mono:    ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* type scale — generous, premium */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-md:   18px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  44px;
+  --text-4xl:  60px;
+  --text-5xl:  80px;
+
+  --leading-tight: 1.1;
+  --leading-snug:  1.25;
+  --leading-body:  1.55;
+  --leading-loose: 1.7;
+
+  /* ---------- Motion ---------- */
+  --ease-soft:   cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 120ms;
+  --dur-base: 220ms;
+  --dur-slow: 420ms;
+}
+
+/* ============================================================
+   Base reset + semantic typographic styles
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--ink-900);
+  margin: 0 0 var(--space-4) 0;
+  line-height: var(--leading-tight);
+  font-weight: 400;            /* DM Serif Display only has 400 */
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: var(--text-4xl); letter-spacing: -0.02em; }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl);  font-family: var(--font-sans); font-weight: 700; letter-spacing: -0.005em;}
+h5 { font-size: var(--text-md);  font-family: var(--font-sans); font-weight: 700; margin: 0 0 var(--space-3); }
+
+p {
+  margin: 0 0 var(--space-4);
+  color: var(--fg-muted);
+  text-wrap: pretty;
+  max-width: 64ch;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blush-400);
+}
+
+.script {
+  font-family: var(--font-script);
+  font-weight: 500;
+  color: var(--lavender-400);
+  font-size: 1.4em;
+  line-height: 1;
+}
+
+small, .small { font-size: var(--text-sm); color: var(--fg-subtle); }
+code, .mono   { font-family: var(--font-mono); font-size: 0.92em; }
+
+a {
+  color: var(--cloud-500);
+  text-decoration: none;
+  border-bottom: 1px solid var(--cloud-200);
+  transition: color var(--dur-fast) var(--ease-soft), border-color var(--dur-fast) var(--ease-soft);
+}
+a:hover { color: var(--cloud-600); border-color: var(--cloud-400); }

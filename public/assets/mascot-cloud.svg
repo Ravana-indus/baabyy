@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="Cloud mascot">
+  <defs>
+    <linearGradient id="mc-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"></stop>
+      <stop offset="1" stop-color="#DEECF5"></stop>
+    </linearGradient>
+    <linearGradient id="mc-cheek" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1C1CD"></stop>
+      <stop offset="1" stop-color="#E59CAE"></stop>
+    </linearGradient>
+    <radialGradient id="mc-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1F2236" stop-opacity=".18"></stop>
+      <stop offset="1" stop-color="#1F2236" stop-opacity="0"></stop>
+    </radialGradient>
+  </defs>
+
+  
+  <ellipse cx="100" cy="148" rx="58" ry="6" fill="url(#mc-shadow)"></ellipse>
+
+  
+  <g transform="translate(16 18)">
+    <path d="M28 96c-15 0-26-11-26-24 0-13 10-22 23-22 1-17 16-28 33-28 16 0 30 10 33 24 4-2 9-3 14-3 15 0 27 12 27 27 0 2-.4 5-.8 7 9 2 16 10 16 21 0 12-10 22-23 22H28z" fill="url(#mc-body)" stroke="#BBD7E8" stroke-width="2"></path>
+
+    
+    <path d="M28 92c-12 0-22-8-22-19" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".7"></path>
+
+    
+    <ellipse cx="40" cy="78" rx="9" ry="5.5" fill="url(#mc-cheek)" opacity=".9"></ellipse>
+    <ellipse cx="108" cy="78" rx="9" ry="5.5" fill="url(#mc-cheek)" opacity=".9"></ellipse>
+
+    
+    <path d="M54 64 q6 -7 12 0" stroke="#1F2236" stroke-width="3.5" fill="none" stroke-linecap="round"></path>
+    <path d="M82 64 q6 -7 12 0" stroke="#1F2236" stroke-width="3.5" fill="none" stroke-linecap="round"></path>
+
+    
+    <path d="M66 82 q8 6 16 0" stroke="#1F2236" stroke-width="3" fill="none" stroke-linecap="round"></path>
+
+    
+    <g stroke-linecap="round">
+      <path d="M134 30 v8 M134 42 v6 M126 38 h6 M138 38 h6" stroke="#FFD17A" stroke-width="2.4"></path>
+      <circle cx="134" cy="38" r="2.2" fill="#FFD17A"></circle>
+      <path d="M12 50 v5 M12 58 v3 M7 56 h4 M14 56 h4" stroke="#9778C5" stroke-width="2"></path>
+    </g>
+  </g>
+</svg>
